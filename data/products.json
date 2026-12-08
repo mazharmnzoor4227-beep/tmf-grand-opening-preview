@@ -1,0 +1,3123 @@
+{
+ "store": {
+  "name": "The Men's Fashion",
+  "short": "TMF",
+  "currency": "PKR",
+  "currencySymbol": "Rs.",
+  "freeDelivery": "Delivery Rs 250 · Free over Rs 5,000",
+  "promo": {
+   "percent": 30,
+   "label": "Flat 30% Off",
+   "code": "TMF30"
+  },
+  "whatsapp": "+923032823135",
+  "payment": [
+   "Cash on Delivery"
+  ],
+  "exchange": "7-day easy exchange"
+ },
+ "imageFormat": {
+  "widths": [
+   480,
+   900
+  ],
+  "formats": [
+   "webp"
+  ],
+  "pattern": "{src}-{width}.{format}",
+  "note": "Admin uploader writes these renditions; product photos on white background"
+ },
+ "categories": [
+  {
+   "id": "shirts",
+   "name": "Shirts",
+   "image": null
+  },
+  {
+   "id": "pants",
+   "name": "Pants",
+   "image": null
+  },
+  {
+   "id": "jackets",
+   "name": "Jackets",
+   "image": null
+  },
+  {
+   "id": "polos",
+   "name": "Polo",
+   "image": null
+  },
+  {
+   "id": "tees",
+   "name": "T-Shirts",
+   "image": null
+  },
+  {
+   "id": "offers",
+   "name": "Offers",
+   "image": null,
+   "rule": "tag:sale-30"
+  }
+ ],
+ "hero": [
+  {
+   "type": "image",
+   "video": null,
+   "poster": "img/h/hero-d",
+   "image": "img/h/hero-d",
+   "renditions": "{src}-{640|1000}.webp",
+   "eyebrow": "New season",
+   "title": "Cuban Collar Shirt",
+   "href": "/product/cuban-collar-shirt.html",
+   "note": "Set type to 'video' and video to an mp4 path to play a video here"
+  }
+ ],
+ "products": [
+  {
+   "id": "oxford-shirt",
+   "handle": "oxford-shirt",
+   "title": "Classic Oxford Shirt",
+   "vendor": "The Men's Fashion",
+   "category": "shirts",
+   "subcategory": "formal",
+   "tags": [
+    "shirts",
+    "best-seller",
+    "sale-30"
+   ],
+   "status": "active",
+   "badge": "Best Seller",
+   "description": "A wardrobe cornerstone cut from substantial cotton Oxford cloth. Button-down collar, single chest pocket and a regular fit that sits clean under a blazer or on its own.",
+   "fabric": "100% cotton Oxford, 140 GSM",
+   "care": [
+    "Machine wash cold, 30°C",
+    "Do not bleach",
+    "Iron on medium heat",
+    "Hang to dry"
+   ],
+   "rating": 4.8,
+   "reviewCount": 30,
+   "sortRank": 0,
+   "newRank": 99,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "White",
+      "Sky Blue",
+      "Black"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "price": 3143,
+   "compareAtPrice": 4490,
+   "colors": [
+    {
+     "name": "White",
+     "swatch": {
+      "type": "hex",
+      "value": "#f4f4f2"
+     },
+     "images": [
+      {
+       "src": "img/p/oxford-shirt-0",
+       "alt": "Classic Oxford Shirt in White",
+       "width": 900,
+       "height": 1200
+      },
+      {
+       "src": "img/p/oxford-shirt-model",
+       "alt": "Classic Oxford Shirt in White — on model",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Sky Blue",
+     "swatch": {
+      "type": "hex",
+      "value": "#a9c4dd"
+     },
+     "images": [
+      {
+       "src": "img/p/oxford-shirt-1",
+       "alt": "Classic Oxford Shirt in Sky Blue",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Black",
+     "swatch": {
+      "type": "hex",
+      "value": "#1b1b1b"
+     },
+     "images": [
+      {
+       "src": "img/p/oxford-shirt-2",
+       "alt": "Classic Oxford Shirt in Black",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": {
+    "src": "img/p/oxford-shirt-model",
+    "alt": "Classic Oxford Shirt on model"
+   },
+   "variants": [
+    {
+     "id": "oxford-shirt-white-s",
+     "sku": "TMF-OS-WHI-S",
+     "title": "White / S",
+     "option1": "White",
+     "option2": "S",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-white-m",
+     "sku": "TMF-OS-WHI-M",
+     "title": "White / M",
+     "option1": "White",
+     "option2": "M",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-white-l",
+     "sku": "TMF-OS-WHI-L",
+     "title": "White / L",
+     "option1": "White",
+     "option2": "L",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-white-xl",
+     "sku": "TMF-OS-WHI-XL",
+     "title": "White / XL",
+     "option1": "White",
+     "option2": "XL",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-white-xxl",
+     "sku": "TMF-OS-WHI-XXL",
+     "title": "White / XXL",
+     "option1": "White",
+     "option2": "XXL",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 0,
+     "available": false
+    },
+    {
+     "id": "oxford-shirt-sky-blue-s",
+     "sku": "TMF-OS-SKY-S",
+     "title": "Sky Blue / S",
+     "option1": "Sky Blue",
+     "option2": "S",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-sky-blue-m",
+     "sku": "TMF-OS-SKY-M",
+     "title": "Sky Blue / M",
+     "option1": "Sky Blue",
+     "option2": "M",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-sky-blue-l",
+     "sku": "TMF-OS-SKY-L",
+     "title": "Sky Blue / L",
+     "option1": "Sky Blue",
+     "option2": "L",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-sky-blue-xl",
+     "sku": "TMF-OS-SKY-XL",
+     "title": "Sky Blue / XL",
+     "option1": "Sky Blue",
+     "option2": "XL",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-sky-blue-xxl",
+     "sku": "TMF-OS-SKY-XXL",
+     "title": "Sky Blue / XXL",
+     "option1": "Sky Blue",
+     "option2": "XXL",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-black-s",
+     "sku": "TMF-OS-BLA-S",
+     "title": "Black / S",
+     "option1": "Black",
+     "option2": "S",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-black-m",
+     "sku": "TMF-OS-BLA-M",
+     "title": "Black / M",
+     "option1": "Black",
+     "option2": "M",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-black-l",
+     "sku": "TMF-OS-BLA-L",
+     "title": "Black / L",
+     "option1": "Black",
+     "option2": "L",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-black-xl",
+     "sku": "TMF-OS-BLA-XL",
+     "title": "Black / XL",
+     "option1": "Black",
+     "option2": "XL",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "oxford-shirt-black-xxl",
+     "sku": "TMF-OS-BLA-XXL",
+     "title": "Black / XXL",
+     "option1": "Black",
+     "option2": "XXL",
+     "price": 3143,
+     "compareAtPrice": 4490,
+     "inventoryQuantity": 7,
+     "available": true
+    }
+   ]
+  },
+  {
+   "id": "linen-band-collar-shirt",
+   "handle": "linen-band-collar-shirt",
+   "title": "Linen Band-Collar Shirt",
+   "vendor": "The Men's Fashion",
+   "category": "shirts",
+   "subcategory": "linen",
+   "tags": [
+    "shirts",
+    "new-arrival",
+    "sale-30",
+    "best-seller"
+   ],
+   "status": "active",
+   "badge": "New",
+   "description": "Breathable pure linen with a minimal band collar. Garment-washed for a soft hand and that relaxed, lived-in drape linen is loved for.",
+   "fabric": "100% European linen, garment washed",
+   "care": [
+    "Machine wash cold, 30°C",
+    "Do not bleach",
+    "Iron on medium heat",
+    "Hang to dry"
+   ],
+   "rating": 4.5,
+   "reviewCount": 73,
+   "sortRank": 1,
+   "newRank": 0,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Ivory",
+      "Olive",
+      "Navy"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "price": 3703,
+   "compareAtPrice": 5290,
+   "colors": [
+    {
+     "name": "Ivory",
+     "swatch": {
+      "type": "hex",
+      "value": "#ece6d8"
+     },
+     "images": [
+      {
+       "src": "img/p/linen-band-collar-shirt-0",
+       "alt": "Linen Band-Collar Shirt in Ivory",
+       "width": 900,
+       "height": 1200
+      },
+      {
+       "src": "img/p/linen-band-collar-shirt-model",
+       "alt": "Linen Band-Collar Shirt in Ivory — on model",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Olive",
+     "swatch": {
+      "type": "hex",
+      "value": "#6b6a45"
+     },
+     "images": [
+      {
+       "src": "img/p/linen-band-collar-shirt-1",
+       "alt": "Linen Band-Collar Shirt in Olive",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Navy",
+     "swatch": {
+      "type": "hex",
+      "value": "#22304a"
+     },
+     "images": [
+      {
+       "src": "img/p/linen-band-collar-shirt-2",
+       "alt": "Linen Band-Collar Shirt in Navy",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": {
+    "src": "img/p/linen-band-collar-shirt-model",
+    "alt": "Linen Band-Collar Shirt on model"
+   },
+   "variants": [
+    {
+     "id": "linen-band-collar-shirt-ivory-s",
+     "sku": "TMF-LBCS-IVO-S",
+     "title": "Ivory / S",
+     "option1": "Ivory",
+     "option2": "S",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 0,
+     "available": false
+    },
+    {
+     "id": "linen-band-collar-shirt-ivory-m",
+     "sku": "TMF-LBCS-IVO-M",
+     "title": "Ivory / M",
+     "option1": "Ivory",
+     "option2": "M",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-ivory-l",
+     "sku": "TMF-LBCS-IVO-L",
+     "title": "Ivory / L",
+     "option1": "Ivory",
+     "option2": "L",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-ivory-xl",
+     "sku": "TMF-LBCS-IVO-XL",
+     "title": "Ivory / XL",
+     "option1": "Ivory",
+     "option2": "XL",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-ivory-xxl",
+     "sku": "TMF-LBCS-IVO-XXL",
+     "title": "Ivory / XXL",
+     "option1": "Ivory",
+     "option2": "XXL",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-olive-s",
+     "sku": "TMF-LBCS-OLI-S",
+     "title": "Olive / S",
+     "option1": "Olive",
+     "option2": "S",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-olive-m",
+     "sku": "TMF-LBCS-OLI-M",
+     "title": "Olive / M",
+     "option1": "Olive",
+     "option2": "M",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-olive-l",
+     "sku": "TMF-LBCS-OLI-L",
+     "title": "Olive / L",
+     "option1": "Olive",
+     "option2": "L",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-olive-xl",
+     "sku": "TMF-LBCS-OLI-XL",
+     "title": "Olive / XL",
+     "option1": "Olive",
+     "option2": "XL",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-olive-xxl",
+     "sku": "TMF-LBCS-OLI-XXL",
+     "title": "Olive / XXL",
+     "option1": "Olive",
+     "option2": "XXL",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-navy-s",
+     "sku": "TMF-LBCS-NAV-S",
+     "title": "Navy / S",
+     "option1": "Navy",
+     "option2": "S",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-navy-m",
+     "sku": "TMF-LBCS-NAV-M",
+     "title": "Navy / M",
+     "option1": "Navy",
+     "option2": "M",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-navy-l",
+     "sku": "TMF-LBCS-NAV-L",
+     "title": "Navy / L",
+     "option1": "Navy",
+     "option2": "L",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-navy-xl",
+     "sku": "TMF-LBCS-NAV-XL",
+     "title": "Navy / XL",
+     "option1": "Navy",
+     "option2": "XL",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "linen-band-collar-shirt-navy-xxl",
+     "sku": "TMF-LBCS-NAV-XXL",
+     "title": "Navy / XXL",
+     "option1": "Navy",
+     "option2": "XXL",
+     "price": 3703,
+     "compareAtPrice": 5290,
+     "inventoryQuantity": 22,
+     "available": true
+    }
+   ]
+  },
+  {
+   "id": "cuban-collar-shirt",
+   "handle": "cuban-collar-shirt",
+   "title": "Cuban Collar Resort Shirt",
+   "vendor": "The Men's Fashion",
+   "category": "shirts",
+   "subcategory": "casual",
+   "tags": [
+    "shirts",
+    "new-arrival",
+    "sale-30"
+   ],
+   "status": "active",
+   "badge": "New",
+   "description": "A fluid camp-collar shirt with a boxy, relaxed silhouette. Made for warm evenings, worn open or buttoned to the top.",
+   "fabric": "100% viscose, soft fluid drape",
+   "care": [
+    "Machine wash cold, 30°C",
+    "Do not bleach",
+    "Iron on medium heat",
+    "Hang to dry"
+   ],
+   "rating": 4.7,
+   "reviewCount": 123,
+   "sortRank": 2,
+   "newRank": 1,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "Sand",
+      "Sage"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "price": 2793,
+   "compareAtPrice": 3990,
+   "colors": [
+    {
+     "name": "Black",
+     "swatch": {
+      "type": "hex",
+      "value": "#161616"
+     },
+     "images": [
+      {
+       "src": "img/p/cuban-collar-shirt-0",
+       "alt": "Cuban Collar Resort Shirt in Black",
+       "width": 900,
+       "height": 1200
+      },
+      {
+       "src": "img/p/cuban-collar-shirt-model",
+       "alt": "Cuban Collar Resort Shirt in Black — on model",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Sand",
+     "swatch": {
+      "type": "hex",
+      "value": "#cdb99a"
+     },
+     "images": [
+      {
+       "src": "img/p/cuban-collar-shirt-1",
+       "alt": "Cuban Collar Resort Shirt in Sand",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Sage",
+     "swatch": {
+      "type": "hex",
+      "value": "#9aa58e"
+     },
+     "images": [
+      {
+       "src": "img/p/cuban-collar-shirt-2",
+       "alt": "Cuban Collar Resort Shirt in Sage",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": {
+    "src": "img/p/cuban-collar-shirt-model",
+    "alt": "Cuban Collar Resort Shirt on model"
+   },
+   "variants": [
+    {
+     "id": "cuban-collar-shirt-black-s",
+     "sku": "TMF-CCS-BLA-S",
+     "title": "Black / S",
+     "option1": "Black",
+     "option2": "S",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-black-m",
+     "sku": "TMF-CCS-BLA-M",
+     "title": "Black / M",
+     "option1": "Black",
+     "option2": "M",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-black-l",
+     "sku": "TMF-CCS-BLA-L",
+     "title": "Black / L",
+     "option1": "Black",
+     "option2": "L",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-black-xl",
+     "sku": "TMF-CCS-BLA-XL",
+     "title": "Black / XL",
+     "option1": "Black",
+     "option2": "XL",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-black-xxl",
+     "sku": "TMF-CCS-BLA-XXL",
+     "title": "Black / XXL",
+     "option1": "Black",
+     "option2": "XXL",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-sand-s",
+     "sku": "TMF-CCS-SAN-S",
+     "title": "Sand / S",
+     "option1": "Sand",
+     "option2": "S",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-sand-m",
+     "sku": "TMF-CCS-SAN-M",
+     "title": "Sand / M",
+     "option1": "Sand",
+     "option2": "M",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-sand-l",
+     "sku": "TMF-CCS-SAN-L",
+     "title": "Sand / L",
+     "option1": "Sand",
+     "option2": "L",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-sand-xl",
+     "sku": "TMF-CCS-SAN-XL",
+     "title": "Sand / XL",
+     "option1": "Sand",
+     "option2": "XL",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-sand-xxl",
+     "sku": "TMF-CCS-SAN-XXL",
+     "title": "Sand / XXL",
+     "option1": "Sand",
+     "option2": "XXL",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-sage-s",
+     "sku": "TMF-CCS-SAG-S",
+     "title": "Sage / S",
+     "option1": "Sage",
+     "option2": "S",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-sage-m",
+     "sku": "TMF-CCS-SAG-M",
+     "title": "Sage / M",
+     "option1": "Sage",
+     "option2": "M",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-sage-l",
+     "sku": "TMF-CCS-SAG-L",
+     "title": "Sage / L",
+     "option1": "Sage",
+     "option2": "L",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-sage-xl",
+     "sku": "TMF-CCS-SAG-XL",
+     "title": "Sage / XL",
+     "option1": "Sage",
+     "option2": "XL",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "cuban-collar-shirt-sage-xxl",
+     "sku": "TMF-CCS-SAG-XXL",
+     "title": "Sage / XXL",
+     "option1": "Sage",
+     "option2": "XXL",
+     "price": 2793,
+     "compareAtPrice": 3990,
+     "inventoryQuantity": 22,
+     "available": true
+    }
+   ]
+  },
+  {
+   "id": "slim-stretch-chinos",
+   "handle": "slim-stretch-chinos",
+   "title": "Slim Fit Stretch Chinos",
+   "vendor": "The Men's Fashion",
+   "category": "pants",
+   "subcategory": "chinos",
+   "tags": [
+    "pants",
+    "best-seller",
+    "sale-30"
+   ],
+   "status": "active",
+   "badge": "Best Seller",
+   "description": "Our everyday chino, cut slim with a touch of stretch for all-day comfort. Clean flat front, slant pockets and a tapered leg.",
+   "fabric": "98% cotton, 2% elastane twill",
+   "care": [
+    "Machine wash cold, inside out",
+    "Do not tumble dry",
+    "Iron on medium heat"
+   ],
+   "rating": 4.7,
+   "reviewCount": 68,
+   "sortRank": 3,
+   "newRank": 99,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Beige",
+      "Navy",
+      "Charcoal",
+      "Olive"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+     ]
+    }
+   ],
+   "price": 3493,
+   "compareAtPrice": 4990,
+   "colors": [
+    {
+     "name": "Beige",
+     "swatch": {
+      "type": "hex",
+      "value": "#cbb592"
+     },
+     "images": [
+      {
+       "src": "img/p/slim-stretch-chinos-0",
+       "alt": "Slim Fit Stretch Chinos in Beige",
+       "width": 900,
+       "height": 1200
+      },
+      {
+       "src": "img/p/slim-stretch-chinos-model",
+       "alt": "Slim Fit Stretch Chinos in Beige — on model",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Navy",
+     "swatch": {
+      "type": "hex",
+      "value": "#232f45"
+     },
+     "images": [
+      {
+       "src": "img/p/slim-stretch-chinos-1",
+       "alt": "Slim Fit Stretch Chinos in Navy",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Charcoal",
+     "swatch": {
+      "type": "hex",
+      "value": "#3c3d40"
+     },
+     "images": [
+      {
+       "src": "img/p/slim-stretch-chinos-2",
+       "alt": "Slim Fit Stretch Chinos in Charcoal",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Olive",
+     "swatch": {
+      "type": "hex",
+      "value": "#5f5f3e"
+     },
+     "images": [
+      {
+       "src": "img/p/slim-stretch-chinos-3",
+       "alt": "Slim Fit Stretch Chinos in Olive",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": {
+    "src": "img/p/slim-stretch-chinos-model",
+    "alt": "Slim Fit Stretch Chinos on model"
+   },
+   "variants": [
+    {
+     "id": "slim-stretch-chinos-beige-30",
+     "sku": "TMF-SSC-BEI-30",
+     "title": "Beige / 30",
+     "option1": "Beige",
+     "option2": "30",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-beige-32",
+     "sku": "TMF-SSC-BEI-32",
+     "title": "Beige / 32",
+     "option1": "Beige",
+     "option2": "32",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-beige-34",
+     "sku": "TMF-SSC-BEI-34",
+     "title": "Beige / 34",
+     "option1": "Beige",
+     "option2": "34",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-beige-36",
+     "sku": "TMF-SSC-BEI-36",
+     "title": "Beige / 36",
+     "option1": "Beige",
+     "option2": "36",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-beige-38",
+     "sku": "TMF-SSC-BEI-38",
+     "title": "Beige / 38",
+     "option1": "Beige",
+     "option2": "38",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-navy-30",
+     "sku": "TMF-SSC-NAV-30",
+     "title": "Navy / 30",
+     "option1": "Navy",
+     "option2": "30",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-navy-32",
+     "sku": "TMF-SSC-NAV-32",
+     "title": "Navy / 32",
+     "option1": "Navy",
+     "option2": "32",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-navy-34",
+     "sku": "TMF-SSC-NAV-34",
+     "title": "Navy / 34",
+     "option1": "Navy",
+     "option2": "34",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-navy-36",
+     "sku": "TMF-SSC-NAV-36",
+     "title": "Navy / 36",
+     "option1": "Navy",
+     "option2": "36",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-navy-38",
+     "sku": "TMF-SSC-NAV-38",
+     "title": "Navy / 38",
+     "option1": "Navy",
+     "option2": "38",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-charcoal-30",
+     "sku": "TMF-SSC-CHA-30",
+     "title": "Charcoal / 30",
+     "option1": "Charcoal",
+     "option2": "30",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-charcoal-32",
+     "sku": "TMF-SSC-CHA-32",
+     "title": "Charcoal / 32",
+     "option1": "Charcoal",
+     "option2": "32",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-charcoal-34",
+     "sku": "TMF-SSC-CHA-34",
+     "title": "Charcoal / 34",
+     "option1": "Charcoal",
+     "option2": "34",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-charcoal-36",
+     "sku": "TMF-SSC-CHA-36",
+     "title": "Charcoal / 36",
+     "option1": "Charcoal",
+     "option2": "36",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-charcoal-38",
+     "sku": "TMF-SSC-CHA-38",
+     "title": "Charcoal / 38",
+     "option1": "Charcoal",
+     "option2": "38",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-olive-30",
+     "sku": "TMF-SSC-OLI-30",
+     "title": "Olive / 30",
+     "option1": "Olive",
+     "option2": "30",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-olive-32",
+     "sku": "TMF-SSC-OLI-32",
+     "title": "Olive / 32",
+     "option1": "Olive",
+     "option2": "32",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-olive-34",
+     "sku": "TMF-SSC-OLI-34",
+     "title": "Olive / 34",
+     "option1": "Olive",
+     "option2": "34",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-olive-36",
+     "sku": "TMF-SSC-OLI-36",
+     "title": "Olive / 36",
+     "option1": "Olive",
+     "option2": "36",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "slim-stretch-chinos-olive-38",
+     "sku": "TMF-SSC-OLI-38",
+     "title": "Olive / 38",
+     "option1": "Olive",
+     "option2": "38",
+     "price": 3493,
+     "compareAtPrice": 4990,
+     "inventoryQuantity": 9,
+     "available": true
+    }
+   ]
+  },
+  {
+   "id": "pleated-tailored-trousers",
+   "handle": "pleated-tailored-trousers",
+   "title": "Pleated Tailored Trousers",
+   "vendor": "The Men's Fashion",
+   "category": "pants",
+   "subcategory": "formal",
+   "tags": [
+    "pants",
+    "new-arrival",
+    "best-seller",
+    "sale-30"
+   ],
+   "status": "active",
+   "badge": "",
+   "description": "Sharp, high-waisted trousers with a single front pleat and pressed crease. Tapered through the leg for a modern tailored line.",
+   "fabric": "65% polyester, 33% viscose, 2% elastane",
+   "care": [
+    "Machine wash cold, inside out",
+    "Do not tumble dry",
+    "Iron on medium heat"
+   ],
+   "rating": 4.6,
+   "reviewCount": 36,
+   "sortRank": 4,
+   "newRank": 5,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "Grey"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+     ]
+    }
+   ],
+   "price": 4543,
+   "compareAtPrice": 6490,
+   "colors": [
+    {
+     "name": "Black",
+     "swatch": {
+      "type": "hex",
+      "value": "#151515"
+     },
+     "images": [
+      {
+       "src": "img/p/pleated-tailored-trousers-0",
+       "alt": "Pleated Tailored Trousers in Black",
+       "width": 900,
+       "height": 1200
+      },
+      {
+       "src": "img/p/pleated-tailored-trousers-model",
+       "alt": "Pleated Tailored Trousers in Black — on model",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Grey",
+     "swatch": {
+      "type": "hex",
+      "value": "#8d8d8f"
+     },
+     "images": [
+      {
+       "src": "img/p/pleated-tailored-trousers-1",
+       "alt": "Pleated Tailored Trousers in Grey",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": {
+    "src": "img/p/pleated-tailored-trousers-model",
+    "alt": "Pleated Tailored Trousers on model"
+   },
+   "variants": [
+    {
+     "id": "pleated-tailored-trousers-black-30",
+     "sku": "TMF-PTT-BLA-30",
+     "title": "Black / 30",
+     "option1": "Black",
+     "option2": "30",
+     "price": 4543,
+     "compareAtPrice": 6490,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "pleated-tailored-trousers-black-32",
+     "sku": "TMF-PTT-BLA-32",
+     "title": "Black / 32",
+     "option1": "Black",
+     "option2": "32",
+     "price": 4543,
+     "compareAtPrice": 6490,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "pleated-tailored-trousers-black-34",
+     "sku": "TMF-PTT-BLA-34",
+     "title": "Black / 34",
+     "option1": "Black",
+     "option2": "34",
+     "price": 4543,
+     "compareAtPrice": 6490,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "pleated-tailored-trousers-black-36",
+     "sku": "TMF-PTT-BLA-36",
+     "title": "Black / 36",
+     "option1": "Black",
+     "option2": "36",
+     "price": 4543,
+     "compareAtPrice": 6490,
+     "inventoryQuantity": 22,
+     "available": true
+    },
+    {
+     "id": "pleated-tailored-trousers-black-38",
+     "sku": "TMF-PTT-BLA-38",
+     "title": "Black / 38",
+     "option1": "Black",
+     "option2": "38",
+     "price": 4543,
+     "compareAtPrice": 6490,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "pleated-tailored-trousers-grey-30",
+     "sku": "TMF-PTT-GRE-30",
+     "title": "Grey / 30",
+     "option1": "Grey",
+     "option2": "30",
+     "price": 4543,
+     "compareAtPrice": 6490,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "pleated-tailored-trousers-grey-32",
+     "sku": "TMF-PTT-GRE-32",
+     "title": "Grey / 32",
+     "option1": "Grey",
+     "option2": "32",
+     "price": 4543,
+     "compareAtPrice": 6490,
+     "inventoryQuantity": 22,
+     "available": true
+    },
+    {
+     "id": "pleated-tailored-trousers-grey-34",
+     "sku": "TMF-PTT-GRE-34",
+     "title": "Grey / 34",
+     "option1": "Grey",
+     "option2": "34",
+     "price": 4543,
+     "compareAtPrice": 6490,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "pleated-tailored-trousers-grey-36",
+     "sku": "TMF-PTT-GRE-36",
+     "title": "Grey / 36",
+     "option1": "Grey",
+     "option2": "36",
+     "price": 4543,
+     "compareAtPrice": 6490,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "pleated-tailored-trousers-grey-38",
+     "sku": "TMF-PTT-GRE-38",
+     "title": "Grey / 38",
+     "option1": "Grey",
+     "option2": "38",
+     "price": 4543,
+     "compareAtPrice": 6490,
+     "inventoryQuantity": 7,
+     "available": true
+    }
+   ]
+  },
+  {
+   "id": "relaxed-cargo-pants",
+   "handle": "relaxed-cargo-pants",
+   "title": "Relaxed Cargo Pants",
+   "vendor": "The Men's Fashion",
+   "category": "pants",
+   "subcategory": "cargo",
+   "tags": [
+    "pants",
+    "new-arrival",
+    "sale-30",
+    "best-seller"
+   ],
+   "status": "active",
+   "badge": "",
+   "description": "Utility-inspired cargo trousers in durable cotton twill. Relaxed through the thigh with flap pockets and elasticated cuffs.",
+   "fabric": "100% cotton twill, 260 GSM",
+   "care": [
+    "Machine wash cold, inside out",
+    "Do not tumble dry",
+    "Iron on medium heat"
+   ],
+   "rating": 4.8,
+   "reviewCount": 41,
+   "sortRank": 5,
+   "newRank": 4,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Khaki",
+      "Black"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+     ]
+    }
+   ],
+   "price": 3843,
+   "compareAtPrice": 5490,
+   "colors": [
+    {
+     "name": "Khaki",
+     "swatch": {
+      "type": "hex",
+      "value": "#a89a76"
+     },
+     "images": [
+      {
+       "src": "img/p/relaxed-cargo-pants-0",
+       "alt": "Relaxed Cargo Pants in Khaki",
+       "width": 900,
+       "height": 1200
+      },
+      {
+       "src": "img/p/relaxed-cargo-pants-model",
+       "alt": "Relaxed Cargo Pants in Khaki — on model",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Black",
+     "swatch": {
+      "type": "hex",
+      "value": "#191919"
+     },
+     "images": [
+      {
+       "src": "img/p/relaxed-cargo-pants-1",
+       "alt": "Relaxed Cargo Pants in Black",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": {
+    "src": "img/p/relaxed-cargo-pants-model",
+    "alt": "Relaxed Cargo Pants on model"
+   },
+   "variants": [
+    {
+     "id": "relaxed-cargo-pants-khaki-30",
+     "sku": "TMF-RCP-KHA-30",
+     "title": "Khaki / 30",
+     "option1": "Khaki",
+     "option2": "30",
+     "price": 3843,
+     "compareAtPrice": 5490,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "relaxed-cargo-pants-khaki-32",
+     "sku": "TMF-RCP-KHA-32",
+     "title": "Khaki / 32",
+     "option1": "Khaki",
+     "option2": "32",
+     "price": 3843,
+     "compareAtPrice": 5490,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "relaxed-cargo-pants-khaki-34",
+     "sku": "TMF-RCP-KHA-34",
+     "title": "Khaki / 34",
+     "option1": "Khaki",
+     "option2": "34",
+     "price": 3843,
+     "compareAtPrice": 5490,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "relaxed-cargo-pants-khaki-36",
+     "sku": "TMF-RCP-KHA-36",
+     "title": "Khaki / 36",
+     "option1": "Khaki",
+     "option2": "36",
+     "price": 3843,
+     "compareAtPrice": 5490,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "relaxed-cargo-pants-khaki-38",
+     "sku": "TMF-RCP-KHA-38",
+     "title": "Khaki / 38",
+     "option1": "Khaki",
+     "option2": "38",
+     "price": 3843,
+     "compareAtPrice": 5490,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "relaxed-cargo-pants-black-30",
+     "sku": "TMF-RCP-BLA-30",
+     "title": "Black / 30",
+     "option1": "Black",
+     "option2": "30",
+     "price": 3843,
+     "compareAtPrice": 5490,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "relaxed-cargo-pants-black-32",
+     "sku": "TMF-RCP-BLA-32",
+     "title": "Black / 32",
+     "option1": "Black",
+     "option2": "32",
+     "price": 3843,
+     "compareAtPrice": 5490,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "relaxed-cargo-pants-black-34",
+     "sku": "TMF-RCP-BLA-34",
+     "title": "Black / 34",
+     "option1": "Black",
+     "option2": "34",
+     "price": 3843,
+     "compareAtPrice": 5490,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "relaxed-cargo-pants-black-36",
+     "sku": "TMF-RCP-BLA-36",
+     "title": "Black / 36",
+     "option1": "Black",
+     "option2": "36",
+     "price": 3843,
+     "compareAtPrice": 5490,
+     "inventoryQuantity": 0,
+     "available": false
+    },
+    {
+     "id": "relaxed-cargo-pants-black-38",
+     "sku": "TMF-RCP-BLA-38",
+     "title": "Black / 38",
+     "option1": "Black",
+     "option2": "38",
+     "price": 3843,
+     "compareAtPrice": 5490,
+     "inventoryQuantity": 15,
+     "available": true
+    }
+   ]
+  },
+  {
+   "id": "pique-polo",
+   "handle": "pique-polo",
+   "title": "Signature Piqué Polo",
+   "vendor": "The Men's Fashion",
+   "category": "polos",
+   "subcategory": "pique",
+   "tags": [
+    "polos",
+    "best-seller",
+    "sale-30",
+    "new-arrival"
+   ],
+   "status": "active",
+   "badge": "Best Seller",
+   "description": "The signature polo in breathable honeycomb piqué. Ribbed collar and cuffs, three-button placket, regular fit.",
+   "fabric": "100% combed cotton piqué, 220 GSM",
+   "care": [
+    "Machine wash cold, 30°C",
+    "Wash with similar colours",
+    "Dry flat in shade"
+   ],
+   "rating": 4.5,
+   "reviewCount": 109,
+   "sortRank": 6,
+   "newRank": 6,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "White",
+      "Navy",
+      "Bottle Green"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "price": 2093,
+   "compareAtPrice": 2990,
+   "colors": [
+    {
+     "name": "Black",
+     "swatch": {
+      "type": "hex",
+      "value": "#141414"
+     },
+     "images": [
+      {
+       "src": "img/p/pique-polo-0",
+       "alt": "Signature Piqué Polo in Black",
+       "width": 900,
+       "height": 1200
+      },
+      {
+       "src": "img/p/pique-polo-model",
+       "alt": "Signature Piqué Polo in Black — on model",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "White",
+     "swatch": {
+      "type": "hex",
+      "value": "#f5f5f3"
+     },
+     "images": [
+      {
+       "src": "img/p/pique-polo-1",
+       "alt": "Signature Piqué Polo in White",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Navy",
+     "swatch": {
+      "type": "hex",
+      "value": "#1f2a44"
+     },
+     "images": [
+      {
+       "src": "img/p/pique-polo-2",
+       "alt": "Signature Piqué Polo in Navy",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Bottle Green",
+     "swatch": {
+      "type": "hex",
+      "value": "#1f3d2f"
+     },
+     "images": [
+      {
+       "src": "img/p/pique-polo-3",
+       "alt": "Signature Piqué Polo in Bottle Green",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": {
+    "src": "img/p/pique-polo-model",
+    "alt": "Signature Piqué Polo on model"
+   },
+   "variants": [
+    {
+     "id": "pique-polo-black-s",
+     "sku": "TMF-PP-BLA-S",
+     "title": "Black / S",
+     "option1": "Black",
+     "option2": "S",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "pique-polo-black-m",
+     "sku": "TMF-PP-BLA-M",
+     "title": "Black / M",
+     "option1": "Black",
+     "option2": "M",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "pique-polo-black-l",
+     "sku": "TMF-PP-BLA-L",
+     "title": "Black / L",
+     "option1": "Black",
+     "option2": "L",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "pique-polo-black-xl",
+     "sku": "TMF-PP-BLA-XL",
+     "title": "Black / XL",
+     "option1": "Black",
+     "option2": "XL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "pique-polo-black-xxl",
+     "sku": "TMF-PP-BLA-XXL",
+     "title": "Black / XXL",
+     "option1": "Black",
+     "option2": "XXL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "pique-polo-white-s",
+     "sku": "TMF-PP-WHI-S",
+     "title": "White / S",
+     "option1": "White",
+     "option2": "S",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "pique-polo-white-m",
+     "sku": "TMF-PP-WHI-M",
+     "title": "White / M",
+     "option1": "White",
+     "option2": "M",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "pique-polo-white-l",
+     "sku": "TMF-PP-WHI-L",
+     "title": "White / L",
+     "option1": "White",
+     "option2": "L",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "pique-polo-white-xl",
+     "sku": "TMF-PP-WHI-XL",
+     "title": "White / XL",
+     "option1": "White",
+     "option2": "XL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "pique-polo-white-xxl",
+     "sku": "TMF-PP-WHI-XXL",
+     "title": "White / XXL",
+     "option1": "White",
+     "option2": "XXL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "pique-polo-navy-s",
+     "sku": "TMF-PP-NAV-S",
+     "title": "Navy / S",
+     "option1": "Navy",
+     "option2": "S",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "pique-polo-navy-m",
+     "sku": "TMF-PP-NAV-M",
+     "title": "Navy / M",
+     "option1": "Navy",
+     "option2": "M",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "pique-polo-navy-l",
+     "sku": "TMF-PP-NAV-L",
+     "title": "Navy / L",
+     "option1": "Navy",
+     "option2": "L",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "pique-polo-navy-xl",
+     "sku": "TMF-PP-NAV-XL",
+     "title": "Navy / XL",
+     "option1": "Navy",
+     "option2": "XL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "pique-polo-navy-xxl",
+     "sku": "TMF-PP-NAV-XXL",
+     "title": "Navy / XXL",
+     "option1": "Navy",
+     "option2": "XXL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "pique-polo-bottle-green-s",
+     "sku": "TMF-PP-BOT-S",
+     "title": "Bottle Green / S",
+     "option1": "Bottle Green",
+     "option2": "S",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "pique-polo-bottle-green-m",
+     "sku": "TMF-PP-BOT-M",
+     "title": "Bottle Green / M",
+     "option1": "Bottle Green",
+     "option2": "M",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "pique-polo-bottle-green-l",
+     "sku": "TMF-PP-BOT-L",
+     "title": "Bottle Green / L",
+     "option1": "Bottle Green",
+     "option2": "L",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "pique-polo-bottle-green-xl",
+     "sku": "TMF-PP-BOT-XL",
+     "title": "Bottle Green / XL",
+     "option1": "Bottle Green",
+     "option2": "XL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "pique-polo-bottle-green-xxl",
+     "sku": "TMF-PP-BOT-XXL",
+     "title": "Bottle Green / XXL",
+     "option1": "Bottle Green",
+     "option2": "XXL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 12,
+     "available": true
+    }
+   ]
+  },
+  {
+   "id": "knitted-polo",
+   "handle": "knitted-polo",
+   "title": "Knitted Open-Collar Polo",
+   "vendor": "The Men's Fashion",
+   "category": "polos",
+   "subcategory": "knitted",
+   "tags": [
+    "polos",
+    "new-arrival",
+    "sale-30",
+    "best-seller"
+   ],
+   "status": "active",
+   "badge": "New",
+   "description": "A fine-gauge knitted polo with an open johnny collar. Elevated enough for dinner, easy enough for the weekend.",
+   "fabric": "100% cotton fine-gauge knit",
+   "care": [
+    "Machine wash cold, 30°C",
+    "Wash with similar colours",
+    "Dry flat in shade"
+   ],
+   "rating": 4.7,
+   "reviewCount": 86,
+   "sortRank": 7,
+   "newRank": 2,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Cream",
+      "Brown",
+      "Black"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "price": 3003,
+   "compareAtPrice": 4290,
+   "colors": [
+    {
+     "name": "Cream",
+     "swatch": {
+      "type": "hex",
+      "value": "#e9e1cf"
+     },
+     "images": [
+      {
+       "src": "img/p/knitted-polo-0",
+       "alt": "Knitted Open-Collar Polo in Cream",
+       "width": 900,
+       "height": 1200
+      },
+      {
+       "src": "img/p/knitted-polo-model",
+       "alt": "Knitted Open-Collar Polo in Cream — on model",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Brown",
+     "swatch": {
+      "type": "hex",
+      "value": "#6b4f3a"
+     },
+     "images": [
+      {
+       "src": "img/p/knitted-polo-1",
+       "alt": "Knitted Open-Collar Polo in Brown",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Black",
+     "swatch": {
+      "type": "hex",
+      "value": "#181818"
+     },
+     "images": [
+      {
+       "src": "img/p/knitted-polo-2",
+       "alt": "Knitted Open-Collar Polo in Black",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": {
+    "src": "img/p/knitted-polo-model",
+    "alt": "Knitted Open-Collar Polo on model"
+   },
+   "variants": [
+    {
+     "id": "knitted-polo-cream-s",
+     "sku": "TMF-KP-CRE-S",
+     "title": "Cream / S",
+     "option1": "Cream",
+     "option2": "S",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-cream-m",
+     "sku": "TMF-KP-CRE-M",
+     "title": "Cream / M",
+     "option1": "Cream",
+     "option2": "M",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-cream-l",
+     "sku": "TMF-KP-CRE-L",
+     "title": "Cream / L",
+     "option1": "Cream",
+     "option2": "L",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-cream-xl",
+     "sku": "TMF-KP-CRE-XL",
+     "title": "Cream / XL",
+     "option1": "Cream",
+     "option2": "XL",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-cream-xxl",
+     "sku": "TMF-KP-CRE-XXL",
+     "title": "Cream / XXL",
+     "option1": "Cream",
+     "option2": "XXL",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 22,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-brown-s",
+     "sku": "TMF-KP-BRO-S",
+     "title": "Brown / S",
+     "option1": "Brown",
+     "option2": "S",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-brown-m",
+     "sku": "TMF-KP-BRO-M",
+     "title": "Brown / M",
+     "option1": "Brown",
+     "option2": "M",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-brown-l",
+     "sku": "TMF-KP-BRO-L",
+     "title": "Brown / L",
+     "option1": "Brown",
+     "option2": "L",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-brown-xl",
+     "sku": "TMF-KP-BRO-XL",
+     "title": "Brown / XL",
+     "option1": "Brown",
+     "option2": "XL",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-brown-xxl",
+     "sku": "TMF-KP-BRO-XXL",
+     "title": "Brown / XXL",
+     "option1": "Brown",
+     "option2": "XXL",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-black-s",
+     "sku": "TMF-KP-BLA-S",
+     "title": "Black / S",
+     "option1": "Black",
+     "option2": "S",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-black-m",
+     "sku": "TMF-KP-BLA-M",
+     "title": "Black / M",
+     "option1": "Black",
+     "option2": "M",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-black-l",
+     "sku": "TMF-KP-BLA-L",
+     "title": "Black / L",
+     "option1": "Black",
+     "option2": "L",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-black-xl",
+     "sku": "TMF-KP-BLA-XL",
+     "title": "Black / XL",
+     "option1": "Black",
+     "option2": "XL",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 22,
+     "available": true
+    },
+    {
+     "id": "knitted-polo-black-xxl",
+     "sku": "TMF-KP-BLA-XXL",
+     "title": "Black / XXL",
+     "option1": "Black",
+     "option2": "XXL",
+     "price": 3003,
+     "compareAtPrice": 4290,
+     "inventoryQuantity": 22,
+     "available": true
+    }
+   ]
+  },
+  {
+   "id": "nylon-bomber-jacket",
+   "handle": "nylon-bomber-jacket",
+   "title": "Nylon Bomber Jacket",
+   "vendor": "The Men's Fashion",
+   "category": "jackets",
+   "subcategory": "bomber",
+   "tags": [
+    "jackets",
+    "best-seller",
+    "sale-30",
+    "new-arrival"
+   ],
+   "status": "active",
+   "badge": "Best Seller",
+   "description": "A modern take on the MA-1 bomber. Matte nylon shell, light padding and ribbed trims, with a utility sleeve pocket.",
+   "fabric": "Shell 100% nylon, lining 100% polyester",
+   "care": [
+    "Dry clean only",
+    "Store on a wide hanger",
+    "Keep away from direct heat"
+   ],
+   "rating": 4.6,
+   "reviewCount": 49,
+   "sortRank": 8,
+   "newRank": 7,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "Olive"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "price": 6293,
+   "compareAtPrice": 8990,
+   "colors": [
+    {
+     "name": "Black",
+     "swatch": {
+      "type": "hex",
+      "value": "#121212"
+     },
+     "images": [
+      {
+       "src": "img/p/nylon-bomber-jacket-0",
+       "alt": "Nylon Bomber Jacket in Black",
+       "width": 900,
+       "height": 1200
+      },
+      {
+       "src": "img/p/nylon-bomber-jacket-model",
+       "alt": "Nylon Bomber Jacket in Black — on model",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Olive",
+     "swatch": {
+      "type": "hex",
+      "value": "#585b3e"
+     },
+     "images": [
+      {
+       "src": "img/p/nylon-bomber-jacket-1",
+       "alt": "Nylon Bomber Jacket in Olive",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": {
+    "src": "img/p/nylon-bomber-jacket-model",
+    "alt": "Nylon Bomber Jacket on model"
+   },
+   "variants": [
+    {
+     "id": "nylon-bomber-jacket-black-s",
+     "sku": "TMF-NBJ-BLA-S",
+     "title": "Black / S",
+     "option1": "Black",
+     "option2": "S",
+     "price": 6293,
+     "compareAtPrice": 8990,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "nylon-bomber-jacket-black-m",
+     "sku": "TMF-NBJ-BLA-M",
+     "title": "Black / M",
+     "option1": "Black",
+     "option2": "M",
+     "price": 6293,
+     "compareAtPrice": 8990,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "nylon-bomber-jacket-black-l",
+     "sku": "TMF-NBJ-BLA-L",
+     "title": "Black / L",
+     "option1": "Black",
+     "option2": "L",
+     "price": 6293,
+     "compareAtPrice": 8990,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "nylon-bomber-jacket-black-xl",
+     "sku": "TMF-NBJ-BLA-XL",
+     "title": "Black / XL",
+     "option1": "Black",
+     "option2": "XL",
+     "price": 6293,
+     "compareAtPrice": 8990,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "nylon-bomber-jacket-black-xxl",
+     "sku": "TMF-NBJ-BLA-XXL",
+     "title": "Black / XXL",
+     "option1": "Black",
+     "option2": "XXL",
+     "price": 6293,
+     "compareAtPrice": 8990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "nylon-bomber-jacket-olive-s",
+     "sku": "TMF-NBJ-OLI-S",
+     "title": "Olive / S",
+     "option1": "Olive",
+     "option2": "S",
+     "price": 6293,
+     "compareAtPrice": 8990,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "nylon-bomber-jacket-olive-m",
+     "sku": "TMF-NBJ-OLI-M",
+     "title": "Olive / M",
+     "option1": "Olive",
+     "option2": "M",
+     "price": 6293,
+     "compareAtPrice": 8990,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "nylon-bomber-jacket-olive-l",
+     "sku": "TMF-NBJ-OLI-L",
+     "title": "Olive / L",
+     "option1": "Olive",
+     "option2": "L",
+     "price": 6293,
+     "compareAtPrice": 8990,
+     "inventoryQuantity": 18,
+     "available": true
+    },
+    {
+     "id": "nylon-bomber-jacket-olive-xl",
+     "sku": "TMF-NBJ-OLI-XL",
+     "title": "Olive / XL",
+     "option1": "Olive",
+     "option2": "XL",
+     "price": 6293,
+     "compareAtPrice": 8990,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "nylon-bomber-jacket-olive-xxl",
+     "sku": "TMF-NBJ-OLI-XXL",
+     "title": "Olive / XXL",
+     "option1": "Olive",
+     "option2": "XXL",
+     "price": 6293,
+     "compareAtPrice": 8990,
+     "inventoryQuantity": 15,
+     "available": true
+    }
+   ]
+  },
+  {
+   "id": "suede-trucker-jacket",
+   "handle": "suede-trucker-jacket",
+   "title": "Suede Trucker Jacket",
+   "vendor": "The Men's Fashion",
+   "category": "jackets",
+   "subcategory": "suede",
+   "tags": [
+    "jackets",
+    "new-arrival",
+    "sale-30"
+   ],
+   "status": "active",
+   "badge": "Premium",
+   "description": "A premium trucker jacket in soft-napped suede. Pointed collar, buttoned chest pockets and a structured, boxy fit.",
+   "fabric": "100% goat suede leather, cotton lining",
+   "care": [
+    "Dry clean only",
+    "Store on a wide hanger",
+    "Keep away from direct heat"
+   ],
+   "rating": 4.7,
+   "reviewCount": 130,
+   "sortRank": 9,
+   "newRank": 3,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Tan",
+      "Dark Brown"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "price": 9093,
+   "compareAtPrice": 12990,
+   "colors": [
+    {
+     "name": "Tan",
+     "swatch": {
+      "type": "hex",
+      "value": "#a87b52"
+     },
+     "images": [
+      {
+       "src": "img/p/suede-trucker-jacket-0",
+       "alt": "Suede Trucker Jacket in Tan",
+       "width": 900,
+       "height": 1200
+      },
+      {
+       "src": "img/p/suede-trucker-jacket-model",
+       "alt": "Suede Trucker Jacket in Tan — on model",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Dark Brown",
+     "swatch": {
+      "type": "hex",
+      "value": "#4a3326"
+     },
+     "images": [
+      {
+       "src": "img/p/suede-trucker-jacket-1",
+       "alt": "Suede Trucker Jacket in Dark Brown",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": {
+    "src": "img/p/suede-trucker-jacket-model",
+    "alt": "Suede Trucker Jacket on model"
+   },
+   "variants": [
+    {
+     "id": "suede-trucker-jacket-tan-s",
+     "sku": "TMF-STJ-TAN-S",
+     "title": "Tan / S",
+     "option1": "Tan",
+     "option2": "S",
+     "price": 9093,
+     "compareAtPrice": 12990,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "suede-trucker-jacket-tan-m",
+     "sku": "TMF-STJ-TAN-M",
+     "title": "Tan / M",
+     "option1": "Tan",
+     "option2": "M",
+     "price": 9093,
+     "compareAtPrice": 12990,
+     "inventoryQuantity": 12,
+     "available": true
+    },
+    {
+     "id": "suede-trucker-jacket-tan-l",
+     "sku": "TMF-STJ-TAN-L",
+     "title": "Tan / L",
+     "option1": "Tan",
+     "option2": "L",
+     "price": 9093,
+     "compareAtPrice": 12990,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "suede-trucker-jacket-tan-xl",
+     "sku": "TMF-STJ-TAN-XL",
+     "title": "Tan / XL",
+     "option1": "Tan",
+     "option2": "XL",
+     "price": 9093,
+     "compareAtPrice": 12990,
+     "inventoryQuantity": 15,
+     "available": true
+    },
+    {
+     "id": "suede-trucker-jacket-tan-xxl",
+     "sku": "TMF-STJ-TAN-XXL",
+     "title": "Tan / XXL",
+     "option1": "Tan",
+     "option2": "XXL",
+     "price": 9093,
+     "compareAtPrice": 12990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "suede-trucker-jacket-dark-brown-s",
+     "sku": "TMF-STJ-DAR-S",
+     "title": "Dark Brown / S",
+     "option1": "Dark Brown",
+     "option2": "S",
+     "price": 9093,
+     "compareAtPrice": 12990,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "suede-trucker-jacket-dark-brown-m",
+     "sku": "TMF-STJ-DAR-M",
+     "title": "Dark Brown / M",
+     "option1": "Dark Brown",
+     "option2": "M",
+     "price": 9093,
+     "compareAtPrice": 12990,
+     "inventoryQuantity": 7,
+     "available": true
+    },
+    {
+     "id": "suede-trucker-jacket-dark-brown-l",
+     "sku": "TMF-STJ-DAR-L",
+     "title": "Dark Brown / L",
+     "option1": "Dark Brown",
+     "option2": "L",
+     "price": 9093,
+     "compareAtPrice": 12990,
+     "inventoryQuantity": 9,
+     "available": true
+    },
+    {
+     "id": "suede-trucker-jacket-dark-brown-xl",
+     "sku": "TMF-STJ-DAR-XL",
+     "title": "Dark Brown / XL",
+     "option1": "Dark Brown",
+     "option2": "XL",
+     "price": 9093,
+     "compareAtPrice": 12990,
+     "inventoryQuantity": 4,
+     "available": true
+    },
+    {
+     "id": "suede-trucker-jacket-dark-brown-xxl",
+     "sku": "TMF-STJ-DAR-XXL",
+     "title": "Dark Brown / XXL",
+     "option1": "Dark Brown",
+     "option2": "XXL",
+     "price": 9093,
+     "compareAtPrice": 12990,
+     "inventoryQuantity": 7,
+     "available": true
+    }
+   ]
+  },
+  {
+   "id": "essential-crew-tee",
+   "handle": "essential-crew-tee",
+   "title": "Essential Heavyweight Tee",
+   "vendor": "The Men's Fashion",
+   "category": "tees",
+   "subcategory": "basics",
+   "tags": [
+    "tees",
+    "new-arrival",
+    "best-seller",
+    "sale-30"
+   ],
+   "status": "active",
+   "badge": "New",
+   "description": "A heavyweight 240 GSM cotton tee with a slightly boxy cut, ribbed crew neck and clean double-stitched hems. The one you reach for every day.",
+   "fabric": "100% combed cotton, 240 GSM",
+   "care": [
+    "Machine wash cold, 30°C",
+    "Wash dark colours separately",
+    "Do not tumble dry",
+    "Iron inside out"
+   ],
+   "rating": 4.8,
+   "reviewCount": 41,
+   "sortRank": 3,
+   "newRank": 1,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Black",
+      "White",
+      "Heather Grey"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "price": 1743,
+   "compareAtPrice": 2490,
+   "colors": [
+    {
+     "name": "Black",
+     "swatch": {
+      "type": "hex",
+      "value": "#161616"
+     },
+     "images": [
+      {
+       "src": "img/p/essential-crew-tee-0",
+       "alt": "Essential Heavyweight Tee in Black",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "White",
+     "swatch": {
+      "type": "hex",
+      "value": "#f6f6f4"
+     },
+     "images": [
+      {
+       "src": "img/p/essential-crew-tee-1",
+       "alt": "Essential Heavyweight Tee in White",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Heather Grey",
+     "swatch": {
+      "type": "hex",
+      "value": "#a9a9a6"
+     },
+     "images": [
+      {
+       "src": "img/p/essential-crew-tee-2",
+       "alt": "Essential Heavyweight Tee in Heather Grey",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": null,
+   "variants": [
+    {
+     "id": "essential-crew-tee-black-s",
+     "sku": "TMF-ET-BLA-S",
+     "title": "Black / S",
+     "option1": "Black",
+     "option2": "S",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-black-m",
+     "sku": "TMF-ET-BLA-M",
+     "title": "Black / M",
+     "option1": "Black",
+     "option2": "M",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-black-l",
+     "sku": "TMF-ET-BLA-L",
+     "title": "Black / L",
+     "option1": "Black",
+     "option2": "L",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 2,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-black-xl",
+     "sku": "TMF-ET-BLA-XL",
+     "title": "Black / XL",
+     "option1": "Black",
+     "option2": "XL",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 8,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-black-xxl",
+     "sku": "TMF-ET-BLA-XXL",
+     "title": "Black / XXL",
+     "option1": "Black",
+     "option2": "XXL",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 5,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-white-s",
+     "sku": "TMF-ET-WHI-S",
+     "title": "White / S",
+     "option1": "White",
+     "option2": "S",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 0,
+     "available": false
+    },
+    {
+     "id": "essential-crew-tee-white-m",
+     "sku": "TMF-ET-WHI-M",
+     "title": "White / M",
+     "option1": "White",
+     "option2": "M",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-white-l",
+     "sku": "TMF-ET-WHI-L",
+     "title": "White / L",
+     "option1": "White",
+     "option2": "L",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-white-xl",
+     "sku": "TMF-ET-WHI-XL",
+     "title": "White / XL",
+     "option1": "White",
+     "option2": "XL",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-white-xxl",
+     "sku": "TMF-ET-WHI-XXL",
+     "title": "White / XXL",
+     "option1": "White",
+     "option2": "XXL",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 5,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-heather-grey-s",
+     "sku": "TMF-ET-HEA-S",
+     "title": "Heather Grey / S",
+     "option1": "Heather Grey",
+     "option2": "S",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-heather-grey-m",
+     "sku": "TMF-ET-HEA-M",
+     "title": "Heather Grey / M",
+     "option1": "Heather Grey",
+     "option2": "M",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-heather-grey-l",
+     "sku": "TMF-ET-HEA-L",
+     "title": "Heather Grey / L",
+     "option1": "Heather Grey",
+     "option2": "L",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 0,
+     "available": false
+    },
+    {
+     "id": "essential-crew-tee-heather-grey-xl",
+     "sku": "TMF-ET-HEA-XL",
+     "title": "Heather Grey / XL",
+     "option1": "Heather Grey",
+     "option2": "XL",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 2,
+     "available": true
+    },
+    {
+     "id": "essential-crew-tee-heather-grey-xxl",
+     "sku": "TMF-ET-HEA-XXL",
+     "title": "Heather Grey / XXL",
+     "option1": "Heather Grey",
+     "option2": "XXL",
+     "price": 1743,
+     "compareAtPrice": 2490,
+     "inventoryQuantity": 5,
+     "available": true
+    }
+   ]
+  },
+  {
+   "id": "oversized-pocket-tee",
+   "handle": "oversized-pocket-tee",
+   "title": "Oversized Pocket Tee",
+   "vendor": "The Men's Fashion",
+   "category": "tees",
+   "subcategory": "oversized",
+   "tags": [
+    "tees",
+    "new-arrival",
+    "sale-30"
+   ],
+   "status": "active",
+   "badge": null,
+   "description": "Relaxed drop-shoulder fit in soft garment-washed cotton, finished with a neat chest pocket. Easy with chinos, cargos or under an open shirt.",
+   "fabric": "100% cotton jersey, 220 GSM, garment washed",
+   "care": [
+    "Machine wash cold, 30°C",
+    "Do not bleach",
+    "Dry flat in shade",
+    "Iron on low heat"
+   ],
+   "rating": 4.7,
+   "reviewCount": 23,
+   "sortRank": 9,
+   "newRank": 2,
+   "options": [
+    {
+     "name": "Color",
+     "values": [
+      "Olive",
+      "Sand"
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ],
+   "price": 2093,
+   "compareAtPrice": 2990,
+   "colors": [
+    {
+     "name": "Olive",
+     "swatch": {
+      "type": "hex",
+      "value": "#5f6440"
+     },
+     "images": [
+      {
+       "src": "img/p/oversized-pocket-tee-0",
+       "alt": "Oversized Pocket Tee in Olive",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    },
+    {
+     "name": "Sand",
+     "swatch": {
+      "type": "hex",
+      "value": "#cdbb98"
+     },
+     "images": [
+      {
+       "src": "img/p/oversized-pocket-tee-1",
+       "alt": "Oversized Pocket Tee in Sand",
+       "width": 900,
+       "height": 1200
+      }
+     ]
+    }
+   ],
+   "hoverImage": null,
+   "variants": [
+    {
+     "id": "oversized-pocket-tee-olive-s",
+     "sku": "TMF-OT-OLI-S",
+     "title": "Olive / S",
+     "option1": "Olive",
+     "option2": "S",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 8,
+     "available": true
+    },
+    {
+     "id": "oversized-pocket-tee-olive-m",
+     "sku": "TMF-OT-OLI-M",
+     "title": "Olive / M",
+     "option1": "Olive",
+     "option2": "M",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "oversized-pocket-tee-olive-l",
+     "sku": "TMF-OT-OLI-L",
+     "title": "Olive / L",
+     "option1": "Olive",
+     "option2": "L",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 0,
+     "available": false
+    },
+    {
+     "id": "oversized-pocket-tee-olive-xl",
+     "sku": "TMF-OT-OLI-XL",
+     "title": "Olive / XL",
+     "option1": "Olive",
+     "option2": "XL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 0,
+     "available": false
+    },
+    {
+     "id": "oversized-pocket-tee-olive-xxl",
+     "sku": "TMF-OT-OLI-XXL",
+     "title": "Olive / XXL",
+     "option1": "Olive",
+     "option2": "XXL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 3,
+     "available": true
+    },
+    {
+     "id": "oversized-pocket-tee-sand-s",
+     "sku": "TMF-OT-SAN-S",
+     "title": "Sand / S",
+     "option1": "Sand",
+     "option2": "S",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 5,
+     "available": true
+    },
+    {
+     "id": "oversized-pocket-tee-sand-m",
+     "sku": "TMF-OT-SAN-M",
+     "title": "Sand / M",
+     "option1": "Sand",
+     "option2": "M",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 6,
+     "available": true
+    },
+    {
+     "id": "oversized-pocket-tee-sand-l",
+     "sku": "TMF-OT-SAN-L",
+     "title": "Sand / L",
+     "option1": "Sand",
+     "option2": "L",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 2,
+     "available": true
+    },
+    {
+     "id": "oversized-pocket-tee-sand-xl",
+     "sku": "TMF-OT-SAN-XL",
+     "title": "Sand / XL",
+     "option1": "Sand",
+     "option2": "XL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 0,
+     "available": false
+    },
+    {
+     "id": "oversized-pocket-tee-sand-xxl",
+     "sku": "TMF-OT-SAN-XXL",
+     "title": "Sand / XXL",
+     "option1": "Sand",
+     "option2": "XXL",
+     "price": 2093,
+     "compareAtPrice": 2990,
+     "inventoryQuantity": 5,
+     "available": true
+    }
+   ]
+  }
+ ]
+}
