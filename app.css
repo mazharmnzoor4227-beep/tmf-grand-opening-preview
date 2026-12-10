@@ -162,34 +162,47 @@ h1:not([data-w]) .wr>span{animation:wrin 1s var(--ex) calc(var(--wd,0s) + var(--
 @keyframes tb-btn-glow{0%{box-shadow:0 0 0 0 rgba(255,255,255,.45)}70%{box-shadow:0 0 0 12px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
 @keyframes tb-arrow{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
 @media (max-width:640px){.tb-l{padding:12px 0 12px 16px;gap:5px}.tb-eye{font-size:1.35rem}.tb-eye .ic{width:26px;height:26px}.tb-sub{font-size:.78rem}.tb-line{width:20px}.tb-stock{font-size:11px;padding:4px 9px}.tb-off b{font-size:2.1rem}.tb-off2{font-size:1rem}.tb-btn{padding:9px 14px;font-size:.85rem}.tb-ph{flex-basis:34%}}
-/* ---------- grand opening (client design) ---------- */
-.go{position:relative;display:flex;align-items:center;gap:14px;overflow:hidden;border-radius:18px;background:#000;color:#fff;text-decoration:none;padding:18px 14px;min-height:118px}
-.go::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 26px,rgba(255,255,255,.04) 26px 28px);pointer-events:none}
-.go-stripes{position:absolute;top:-14px;left:-8px;width:110px;height:150%;background:repeating-linear-gradient(-45deg,#ffd400 0 7px,transparent 7px 16px);transform:rotate(12deg);opacity:.9}
-.go-stripes::after{content:"";position:absolute;right:-130px;top:0;width:110px;height:150%;background:repeating-linear-gradient(-45deg,#ffd400 0 7px,transparent 7px 16px)}
-.go-l{display:flex;flex-direction:column;line-height:.92;font-family:var(--fd);font-weight:900;font-style:italic;font-size:clamp(2rem,9vw,3.4rem);letter-spacing:-.02em;transform:skewX(-6deg);position:relative;z-index:1}
-.go-l .y{color:#ffd400}
-.go-div{width:2px;align-self:stretch;background:#fff3;position:relative;z-index:1}
-.go-disc{margin-left:auto;text-align:center;background:#ffd400;color:#000;border-radius:50% 46% 52% 48%/54% 48% 52% 46%;padding:14px 16px;transform:rotate(-4deg);position:relative;z-index:1;box-shadow:0 0 0 6px #ffd40022}
-.go-disc b{display:block;font-family:var(--fd);font-weight:900;font-style:italic;font-size:clamp(1.7rem,7vw,2.4rem);line-height:1}
-.go-disc i{font-style:italic;font-weight:900;font-size:.85rem;letter-spacing:.02em}
+/* ---------- grand opening banners (user's own SVG) ---------- */
+@keyframes tmfStripeSlideTL{0%{transform:translate(-28px,-28px);opacity:0}100%{transform:translate(0,0);opacity:1}}
+@keyframes tmfStripeSlideBR{0%{transform:translate(28px,28px);opacity:0}100%{transform:translate(0,0);opacity:1}}
+@keyframes tmfPaperUnfold{0%{opacity:0;transform:translateY(10px) scale(.97)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes tmfBadgePop{0%{opacity:0;transform:scale(.92)}100%{opacity:1;transform:scale(1)}}
+@keyframes tmfVipSheen{0%,62%{transform:translateX(-140%) skewX(-24deg);opacity:0}72%{opacity:.45}92%{transform:translateX(260%) skewX(-24deg);opacity:0}100%{transform:translateX(260%) skewX(-24deg);opacity:0}}
+@keyframes tmfRayPulse{0%,100%{transform:scale(1);opacity:.92}50%{transform:scale(1.07);opacity:1}}
+@keyframes tmfBrushReveal{0%{opacity:0;transform:scaleX(.94)}100%{opacity:1;transform:scaleX(1)}}
+.tmf-banner-wrap{width:100%;display:block;overflow:hidden;line-height:0;user-select:none}
+.tmf-banner-wrap svg{width:100%;height:auto;display:block}
+.tmf-anim-tl{animation:tmfStripeSlideTL .7s cubic-bezier(.22,1,.36,1) forwards}
+.tmf-anim-br{animation:tmfStripeSlideBR .7s cubic-bezier(.22,1,.36,1) forwards}
+.tmf-anim-text{animation:tmfPaperUnfold .75s cubic-bezier(.22,1,.36,1) forwards}
+.tmf-anim-badge{transform-origin:center;animation:tmfBadgePop .8s cubic-bezier(.22,1,.36,1) .12s both}
+.tmf-vip-sheen{animation:tmfVipSheen 4.2s ease-in-out infinite}
+.tmf-brush-wrap{transform-origin:center;animation:tmfBrushReveal .7s cubic-bezier(.22,1,.36,1) forwards}
+.tmf-ray-left{transform-origin:right center;animation:tmfRayPulse 2.4s ease-in-out infinite}
+.tmf-ray-right{transform-origin:left center;animation:tmfRayPulse 2.4s ease-in-out infinite}
+.tmf-only-mobile{display:block}
+.tmf-only-pc{display:none}
+@media (min-width:768px){.tmf-only-mobile{display:none}.tmf-only-pc{display:block}}
 .go-pills{display:flex;gap:8px;margin-top:12px;overflow-x:auto;scrollbar-width:none}
 .go-pills::-webkit-scrollbar{display:none}
 .go-pills a{flex:1 0 auto;display:flex;align-items:center;justify-content:center;gap:6px;background:#000;color:#fff;border-radius:99px;padding:9px 12px;font-size:.8rem;font-weight:700;line-height:1.15;text-decoration:none;white-space:nowrap}
 .go-pills a .ic{width:20px;height:20px;flex:none}
-.go-viral{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;margin:18px 0 14px;background:#000;border-radius:12px;padding:12px 10px;transform:rotate(-.6deg)}
-.go-viral p{font-family:var(--fd);font-weight:900;font-style:italic;font-size:clamp(1.5rem,7vw,2.2rem);color:#fff;letter-spacing:-.01em;margin:0}
-.go-viral p b{color:#ffd400}
-.gv-spark{width:26px;height:26px;flex:none;background:#ffd400;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
-.gv-spark.r{transform:scaleX(-1)}
 .addcart{display:none;width:100%;margin-top:10px;align-items:center;justify-content:center;gap:8px;background:#000;color:#fff;border:0;border-radius:99px;padding:11px;font-weight:700;font-size:.9rem;cursor:pointer}
 .addcart .ic{width:17px;height:17px}
-.viral .addcart{display:flex}
+.sec[data-sec=go]{padding-top:5.5rem}
+@media (min-width:1024px){.sec[data-sec=go]{padding-top:7rem}}
+.go-pills a{flex:1 1 0;min-width:0;padding:8px 6px;font-size:.72rem}
+.viral .pc .meta{grid-template-columns:1fr}
+.viral .addcart{display:flex;white-space:nowrap}
 .viral .abw{display:none}
 .viral .pc .meta .ct{display:none}
 .viral .pc .meta h3{text-align:center}
 .viral .pc .meta .pr{justify-content:center}
 .viral .pc .meta .sw{justify-content:center}
+.go-svg{display:block;text-decoration:none;border-radius:14px;overflow:hidden}
+.go-svg .tmf-banner-wrap{border-radius:14px}
+.go-viral-svg{margin:18px 0 14px}
+.go-viral-svg .tmf-banner-wrap{border-radius:10px}
 @media (min-width:1024px){.tbanner{height:250px}.tb-l{padding:14px 0 14px 24px;gap:6px}.tb-eye{font-size:1.8rem}.tb-eye .ic{width:36px;height:36px}.tb-rule{max-width:260px}.tb-sub{font-size:.9rem}.tb-line{width:36px}.tb-stock{font-size:13px}.tb-off b{font-size:2.75rem}.tb-off2{font-size:1.25rem}.tb-btn{padding:10px 18px;font-size:.95rem}}
 /* tabs seg */
 .segw{margin:0 -12px;width:calc(100% + 24px);overflow-x:auto;padding:4px 12px;scrollbar-width:none}.segw::-webkit-scrollbar{display:none}
